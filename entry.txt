@@ -1,0 +1,1 @@
+✅ Quick fix complete! It only took three days, a full rewrite, and renaming the bug "legacy behavior" — which we now proudly support.
